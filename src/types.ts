@@ -1,13 +1,13 @@
-export interface Employer {
-  position: string;
-  hotel: string;
-  period: string;
+export interface Milestone {
+  year: string;
+  text: string;
 }
 
 export interface ExperienceItem {
   title: string;
   org: string;
   period: string;
-  employers: Employer[];
+  context?: string;
+  milestones?: Milestone[];
   points: string[];
 }

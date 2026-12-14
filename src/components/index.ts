@@ -1,4 +1,5 @@
 export { Contact } from "./Contact";
+export { Crisis } from "./Crisis";
 export { Education } from "./Education";
 export { Experience } from "./Experience";
 export { Footer } from "./Footer";

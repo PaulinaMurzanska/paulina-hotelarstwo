@@ -2,6 +2,7 @@ import data from "@/data/data.json";
 
 const links = [
   { href: "#kompetencje", label: "Kompetencje" },
+  { href: "#kryzys", label: "Pandemia" },
   { href: "#doswiadczenie", label: "Doświadczenie" },
   { href: "#technologia", label: "Technologia" },
   { href: "#wyksztalcenie", label: "Wykształcenie" },

@@ -1,5 +1,5 @@
 import type { IconType } from "react-icons";
-import { FiClipboard, FiCpu, FiKey, FiSmile, FiTrendingUp, FiUsers } from "react-icons/fi";
+import { FiClipboard, FiCpu, FiKey, FiShield, FiSmile, FiTrendingUp, FiUsers } from "react-icons/fi";
 import data from "@/data/data.json";
 import { SectionHeader } from "./SectionHeader";
 
@@ -9,6 +9,7 @@ const icons: Record<string, IconType> = {
   trending: FiTrendingUp,
   users: FiUsers,
   smile: FiSmile,
+  shield: FiShield,
   cpu: FiCpu,
 };
 

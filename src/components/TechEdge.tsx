@@ -17,6 +17,14 @@ export function TechEdge() {
             </li>
           ))}
         </ul>
+        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/60 mb-3">Systemy i narzędzia</p>
+        <ul className="flex flex-wrap gap-2 mb-10">
+          {techEdge.tools.map((tool) => (
+            <li key={tool} className="px-3 py-1.5 rounded-full border border-white/15 text-sm text-white/85">
+              {tool}
+            </li>
+          ))}
+        </ul>
         <a
           href={profile.itPortfolio}
           className="inline-flex items-center gap-2 text-[var(--gold-light)] font-medium hover:text-white transition-colors"

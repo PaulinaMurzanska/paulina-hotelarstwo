@@ -1,4 +1,4 @@
-import { Contact, Education, Experience, Footer, Hero, Navigation, Strengths, TechEdge } from "@/components";
+import { Contact, Crisis, Education, Experience, Footer, Hero, Navigation, Strengths, TechEdge } from "@/components";
 
 export default function Home() {
   return (
@@ -7,6 +7,7 @@ export default function Home() {
       <main>
         <Hero />
         <Strengths />
+        <Crisis />
         <Experience />
         <TechEdge />
         <Education />

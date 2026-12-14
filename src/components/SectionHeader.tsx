@@ -9,7 +9,7 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false }: Secti
   return (
     <div className="max-w-2xl mb-12">
       <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--gold)] mb-3">{eyebrow}</p>
-      <h2 className={`font-serif text-3xl md:text-4xl leading-tight ${light ? "text-white" : "text-[var(--text-primary)]"}`}>
+      <h2 className={`font-serif text-3xl md:text-4xl leading-tight text-balance ${light ? "text-white" : "text-[var(--text-primary)]"}`}>
         {title}
       </h2>
       {subtitle && (

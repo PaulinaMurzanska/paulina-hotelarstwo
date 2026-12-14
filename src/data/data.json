@@ -1,10 +1,10 @@
 {
   "profile": {
     "name": "Paulina Murzańska",
-    "role": "Manager w hotelarstwie",
+    "role": "Manager hotelu",
     "headline": ["Otwieram hotele.", "Buduję zespoły.", "Porządkuję procesy."],
-    "intro": "12 lat na stanowiskach kierowniczych w hotelarstwie: dwa hotele otwarte od podstaw, procedury stosowane do dziś i zespoły liczące ponad 20 osób. Od ponad 4 lat pracuję też w projektach IT dla klientów międzynarodowych, więc systemy, dane i nowe narzędzia to dla mnie codzienność.",
-    "summary": "Manager w hotelarstwie z 12-letnim doświadczeniem kierowniczym. Otworzyłam od podstaw dwa hotele, opracowałam procedury operacyjne stosowane do dziś, planowałam i kontrolowałam budżety, rekrutowałam i prowadziłam zespoły liczące ponad 20 osób. Od 2022 roku pracuję w projektach IT dla klientów zagranicznych, gdzie porządkuję dokumentację, procesy i przepływ informacji.",
+    "intro": "Ponad 11 lat w hotelarstwie, w tym 9 lat jako manager hotelu. Otworzyłam od podstaw dwa obiekty, prowadziłam trzy marki pod jednym zarządem i ponad 40 pracowników, a po pandemii uruchomiłam hotel ponownie w miesiąc. Od 2022 roku pracuję też w IT, więc systemy, dane i nowe narzędzia to dla mnie codzienność.",
+    "summary": "Manager hotelu z ponad 11-letnim doświadczeniem w hotelarstwie. W latach 2013–2022 zarządzałam aparthotelami Yarden, Zulian i Abella Suites (Artary Hotels): otworzyłam od podstaw dwa obiekty, prowadziłam trzy marki pod jednym zarządem i ponad 40 pracowników, przeprowadziłam hotel przez pandemię i uruchomiłam go ponownie w miesiąc. Od 2022 roku pracuję w projektach IT dla klientów zagranicznych.",
     "availability": "Otwarta na nowe wyzwania",
     "location": "Kraków",
     "email": "p.murzanska@gmail.com",
@@ -22,62 +22,107 @@
     ]
   },
   "stats": [
-    { "value": "12", "label": "lat na stanowiskach kierowniczych w hotelarstwie" },
-    { "value": "2", "label": "hotele otwarte od podstaw" },
-    { "value": "20+", "label": "osób w prowadzonych zespołach" },
-    { "value": "C1", "label": "angielski, praca z gośćmi z całego świata" }
+    { "value": "11+", "label": "lat w hotelarstwie, w tym 9 jako manager hotelu" },
+    { "value": "2", "label": "hotele otwarte od podstaw (2013 i 2016)" },
+    { "value": "40+", "label": "pracowników i 3 marki pod jednym zarządem" },
+    { "value": "1 mies.", "label": "na ponowne uruchomienie hotelu po pandemii" }
   ],
   "strengths": [
     {
       "icon": "key",
       "title": "Otwarcia hoteli",
-      "description": "Dwa hotele otwarte od podstaw: plan i harmonogram otwarcia, budżet, rekrutacja i szkolenie zespołu, wdrożenie standardów obsługi."
-    },
-    {
-      "icon": "clipboard",
-      "title": "Procedury i standardy",
-      "description": "Opracowałam procedury operacyjne i standardy pracy, które są stosowane w hotelach do dziś."
-    },
-    {
-      "icon": "trending",
-      "title": "Budżet i wyniki",
-      "description": "Planowanie i kontrola budżetu, monitorowanie kosztów i wskaźników KPI, raporty dla właścicieli i zarządu."
+      "description": "Dwa obiekty otwarte od podstaw, w 2013 i 2016 roku: pre-opening, budowa zespołu, procedury, kategoryzacja i formalności przeciwpożarowe."
     },
     {
       "icon": "users",
-      "title": "Zespół",
-      "description": "Rekrutacja, wdrażanie, ocena i, gdy było to konieczne, zwalnianie pracowników. Zespoły liczące ponad 20 osób w kilku działach."
+      "title": "Trzy marki, jeden zespół",
+      "description": "Yarden, Zulian i Abella Suites pod jednym zarządem. Ponad 40 pracowników w szczycie: rekrutacja, wdrażanie, ocena, zwolnienia."
     },
     {
-      "icon": "smile",
-      "title": "Goście i partnerzy",
-      "description": "Obsługa gości międzynarodowych, reklamacje i trudne sytuacje, współpraca z partnerami biznesowymi i dostawcami."
+      "icon": "shield",
+      "title": "Kryzys i restart",
+      "description": "Przeprowadziłam hotel przez pandemię: zamknięcie, zwolnienia, utrzymanie gotowości, a potem restart w miesiąc z zespołem ponad 30 osób."
+    },
+    {
+      "icon": "clipboard",
+      "title": "Procedury i bezpieczeństwo",
+      "description": "Procedury operacyjne stosowane do dziś. W restauracji śniadaniowej uporządkowałam dokumentację i wdrożyłam od nowa procedury BHP i sanitarne."
+    },
+    {
+      "icon": "trending",
+      "title": "Sprzedaż, goście i finanse",
+      "description": "Sprzedaż na rynku międzynarodowym i kanały OTA, relacje z gośćmi, analizy finansowe, budżet i rozliczenia z partnerami."
     },
     {
       "icon": "cpu",
       "title": "Systemy i technologia",
-      "description": "Ponad 4 lata w IT: nowe systemy wdrażam szybko, porządkuję dane i dokumentację, wykorzystuję narzędzia AI."
+      "description": "KWHotel, Chart, Avail Pro, YieldPlanet, a od 2022 roku praca w IT. Nowe narzędzia wdrażam szybko i uczę ich zespół."
     }
   ],
+  "crisis": {
+    "eyebrow": "Zarządzanie w kryzysie",
+    "title": "Pandemia: zamknięcie, gotowość i restart w miesiąc",
+    "intro": "Najtrudniejszy okres w mojej karierze i najlepszy dowód na to, jak pracuję pod presją.",
+    "steps": [
+      {
+        "period": "2020",
+        "title": "Zamknięcie",
+        "points": [
+          "Koordynacja wszystkich decyzji z właścicielami hotelu.",
+          "Przeprowadzenie procesu zwolnień całego zespołu.",
+          "Utrzymanie obiektu w gotowości do ponownego otwarcia w każdej chwili."
+        ]
+      },
+      {
+        "period": "2021",
+        "title": "Restart",
+        "points": [
+          "Ponowne uruchomienie hotelu w około miesiąc, przy ograniczonym personelu i wsparciu.",
+          "Samodzielne przywrócenie do działania całej strony technicznej obiektu.",
+          "Rekrutacja i powrót do pracy ponad 30 osób: recepcja, restauracja i wszystkie pozostałe działy."
+        ]
+      }
+    ],
+    "result": "W około miesiąc hotel znów przyjmował gości, z zespołem liczącym ponad 30 osób."
+  },
   "experience": [
     {
-      "title": "Stanowiska kierownicze w hotelarstwie",
-      "org": "12 lat",
-      "period": "",
-      "employers": [],
+      "title": "Manager hotelu",
+      "org": "Artary Hotels",
+      "period": "03.2013 – 03.2022",
+      "context": "Yarden Aparthotel, Zulian Aparthotel (32 pokoje) i Abella Suites: trzy marki przy jednej ulicy, od 2020 roku pod jednym zarządem.",
+      "milestones": [
+        { "year": "2013", "text": "Otwarcie Yarden Aparthotel: pre-opening i budowa zespołu od podstaw." },
+        { "year": "2016", "text": "Otwarcie Zulian Aparthotel (32 pokoje): pre-opening i budowa zespołu od podstaw." },
+        { "year": "2018", "text": "Przejęcie restauracji śniadaniowej po poprzednim kierownictwie: dokumentacja i procedury BHP oraz sanitarne wdrożone od nowa." },
+        { "year": "2020", "text": "Połączenie trzech marek pod jednym zarządem, ponad 40 pracowników. Zamknięcie hotelu w pandemii." },
+        { "year": "2021", "text": "Restart hotelu w około miesiąc, ponad 30 osób z powrotem w pracy." }
+      ],
       "points": [
-        "Otwarcie dwóch hoteli od podstaw: plan i harmonogram otwarcia, budżet, rekrutacja i szkolenie zespołu, wdrożenie standardów obsługi.",
-        "Opracowanie procedur operacyjnych i standardów pracy, które są stosowane w hotelach do dziś.",
-        "Planowanie i kontrola budżetu, monitorowanie kosztów i wskaźników KPI, zestawienia i raporty dla właścicieli i zarządu.",
-        "Zarządzanie zespołami liczącymi ponad 20 osób w kilku działach: rekrutacja, wdrażanie, ocena, zwalnianie.",
-        "Obsługa gości międzynarodowych, rozwiązywanie reklamacji i konfliktów, współpraca z partnerami biznesowymi i dostawcami."
+        "Kompleksowe zarządzanie obiektami: operacje, personel, sprzedaż, finanse i utrzymanie techniczne.",
+        "Zarządzanie personelem ponad 40 osób w szczycie: rekrutacja, wdrażanie, ocena i zwolnienia, z dobrą znajomością prawa pracy.",
+        "Sprzedaż i marketing na rynku międzynarodowym, zarządzanie kanałami OTA, relacje z gośćmi.",
+        "Analizy finansowe, budżet i rozliczenia z partnerami biznesowymi.",
+        "Opracowanie i wdrożenie procedur, które są stosowane w hotelach do dziś.",
+        "Formalności związane z odbiorem przeciwpożarowym budynku i proces kategoryzacji hotelu.",
+        "Rozwiązywanie problemów i reprezentowanie hotelu wobec gości, właścicieli i partnerów."
+      ]
+    },
+    {
+      "title": "Manager apartamentów",
+      "org": "Apartments Group S.C.",
+      "period": "09.2010 – 03.2013",
+      "points": [
+        "Zarządzanie zespołem i nadzór nad wszystkimi procesami obiektu.",
+        "Zarządzanie personelem i utrzymanie techniczne obiektu.",
+        "Rozliczenia z partnerami biznesowymi firmy.",
+        "Rozwiązywanie problemów i reprezentowanie firmy wobec gości i partnerów."
       ]
     },
     {
       "title": "Front-end Developer, Lead Front-end Developer",
       "org": "Sofomo (software house)",
       "period": "03.2022 – obecnie",
-      "employers": [],
       "points": [
         "Projekty dla klientów zagranicznych, często 2–3 równolegle, każdy z innym zespołem, narzędziami i terminami.",
         "Z własnej inicjatywy zbudowałam system dokumentacji dla 5 aplikacji i 15 wydań, w tym dokumenty wymagane przez dział compliance.",
@@ -86,10 +131,9 @@
       ]
     },
     {
-      "title": "Zmiana ścieżki zawodowej",
-      "org": "nauka programowania i pierwsze projekty",
+      "title": "Nauka programowania",
+      "org": "równolegle z pracą w hotelu",
       "period": "2020 – 2022",
-      "employers": [],
       "points": [
         "Samodzielna nauka programowania, potem intensywny kurs Full Stack Developer (420 h).",
         "Pierwszy projekt dla klienta zrealizowany w całości samodzielnie: od ustaleń po wdrożenie."
@@ -101,18 +145,24 @@
     "description": "Po latach w IT patrzę na hotel także od strony systemów i danych. To przydaje się wszędzie tam, gdzie obiekt wdraża nowe narzędzia albo chce pracować sprawniej.",
     "points": [
       { "title": "Wdrażanie systemów", "description": "Nowe narzędzia opanowuję w kilka dni i potrafię przeszkolić z nich zespół." },
-      { "title": "Dane i raporty", "description": "Wykształcenie ekonomiczne i praca z danymi na co dzień: KPI, koszty, zestawienia." },
+      { "title": "Dane i raporty", "description": "Wykształcenie ekonomiczne, analizy finansowe i bardzo dobra znajomość Excela." },
       { "title": "Dokumentacja i procedury", "description": "Porządkuję wiedzę tak, żeby nowa osoba w zespole wiedziała, co robić." },
       { "title": "AI w praktyce", "description": "Na co dzień korzystam z narzędzi AI do analizy dokumentów i automatyzacji powtarzalnej pracy." }
-    ]
+    ],
+    "tools": ["KWHotel", "Chart", "Avail Pro", "YieldPlanet", "Kanały OTA", "MS Excel", "MS Office", "Canva", "Jira", "Confluence", "Narzędzia AI"]
   },
   "education": [
     { "degree": "Magister ekonomii", "field": "Zarządzanie zasobami ludzkimi i doradztwo", "school": "Uniwersytet Ekonomiczny w Krakowie", "years": "2010 – 2013" },
     { "degree": "Licencjat ekonomii", "field": "Międzynarodowe stosunki gospodarcze, specjalizacja finanse", "school": "Uniwersytet Ekonomiczny w Krakowie", "years": "2006 – 2010" },
     { "degree": "Full Stack Developer", "field": "Python, SQL, JavaScript (420 h)", "school": "Codebrainers", "years": "2020 – 2021" }
   ],
+  "courses": [
+    { "name": "Front Desk – Your Challenge", "year": "2013" },
+    { "name": "Marketing i zarządzanie obiektami turystycznymi i hotelowymi", "year": "2012" }
+  ],
   "languages": [
     { "name": "Polski", "level": "ojczysty" },
     { "name": "Angielski", "level": "C1 (biegły)" }
-  ]
+  ],
+  "extras": ["Prawo jazdy kat. B"]
 }
