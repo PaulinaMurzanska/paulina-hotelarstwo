@@ -20,7 +20,7 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const title = `${profile.name} | ${profile.role}: otwarcia hoteli, zespoły, procedury`;
+const title = `${profile.name} | ${profile.role} z doświadczeniem w IT`;
 const description = profile.summary;
 
 export const metadata: Metadata = {
@@ -29,7 +29,10 @@ export const metadata: Metadata = {
   description,
   keywords: [
     "manager hotelu",
+    "dyrektor hotelu",
     "kierownik hotelu",
+    "kategoryzacja hotelu",
+    "HACCP",
     "hotelarstwo",
     "otwarcie hotelu",
     "pre-opening",

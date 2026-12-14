@@ -8,7 +8,7 @@ export function Experience() {
   return (
     <section id="doswiadczenie" className="py-20 md:py-28 bg-white scroll-mt-16">
       <div className="max-w-6xl mx-auto px-5 md:px-10">
-        <SectionHeader eyebrow="Doświadczenie" title="Ponad 11 lat w hotelarstwie, ponad 4 lata w IT" />
+        <SectionHeader eyebrow="Doświadczenie" title={data.experienceTitle} />
         <ol className="border-l border-[var(--border-soft)] ml-2 space-y-14">
           {experience.map((item) => (
             <li key={item.title} className="relative pl-8">
@@ -19,18 +19,7 @@ export function Experience() {
                 </h3>
                 <p className="text-sm text-[var(--text-muted)]">{item.period}</p>
               </div>
-              {item.context && <p className="mt-1 text-[var(--text-muted)]">{item.context}</p>}
-
-              {item.milestones && (
-                <ol className="mt-5 grid sm:grid-cols-2 lg:grid-cols-5 gap-3" aria-label="Najważniejsze etapy">
-                  {item.milestones.map((milestone) => (
-                    <li key={milestone.year} className="rounded-xl bg-[var(--bg-primary)] border border-[var(--border-soft)] p-4">
-                      <span className="block font-serif text-2xl text-[var(--gold)]">{milestone.year}</span>
-                      <span className="block mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">{milestone.text}</span>
-                    </li>
-                  ))}
-                </ol>
-              )}
+              {item.context && <p className="mt-1 max-w-3xl text-[var(--text-muted)]">{item.context}</p>}
 
               <ul className="mt-5 space-y-2 max-w-3xl">
                 {item.points.map((point) => (

@@ -17,11 +17,7 @@ export function Strengths() {
   return (
     <section id="kompetencje" className="py-20 md:py-28 bg-white scroll-mt-16">
       <div className="max-w-6xl mx-auto px-5 md:px-10">
-        <SectionHeader
-          eyebrow="Co wnoszę"
-          title="Doświadczenie, które przekłada się na sprawnie działający hotel"
-          subtitle="Od planu otwarcia, przez zespół i budżet, po codzienną obsługę gości."
-        />
+        <SectionHeader {...data.strengthsSection} />
         <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {data.strengths.map((strength) => {
             const Icon = icons[strength.icon] ?? FiKey;

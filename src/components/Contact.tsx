@@ -15,8 +15,8 @@ export function Contact() {
     <section id="kontakt" className="py-20 md:py-28 scroll-mt-16">
       <div className="max-w-4xl mx-auto px-5 md:px-10 text-center">
         <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--gold)] mb-3">Kontakt</p>
-        <h2 className="font-serif text-3xl md:text-5xl leading-tight mb-6">Porozmawiajmy o Twoim hotelu</h2>
-        <p className="text-lg text-[var(--text-secondary)] mb-10">Szukam roli, w której mogę wziąć odpowiedzialność za obiekt, zespół i wyniki.</p>
+        <h2 className="font-serif text-3xl md:text-5xl leading-tight mb-6">{data.contact.title}</h2>
+        <p className="text-lg text-[var(--text-secondary)] mb-10 text-balance">{data.contact.subtitle}</p>
 
         <ul className="flex flex-wrap justify-center gap-2 mb-12" aria-label="Role, których szukam">
           {profile.lookingFor.map((role) => (

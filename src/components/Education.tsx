@@ -5,7 +5,7 @@ export function Education() {
   return (
     <section id="wyksztalcenie" className="py-20 md:py-28 bg-white scroll-mt-16">
       <div className="max-w-6xl mx-auto px-5 md:px-10">
-        <SectionHeader eyebrow="Wykształcenie i języki" title="Ekonomia, zarządzanie ludźmi i finanse" />
+        <SectionHeader {...data.educationSection} />
         <div className="grid lg:grid-cols-[2fr_1fr] gap-10">
           <ul className="space-y-6">
             {data.education.map((item) => (

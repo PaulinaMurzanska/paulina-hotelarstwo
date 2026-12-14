@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Paulina Murzańska - CV - Manager i dyrektor hotelu</title>
+    <meta name="author" content="Paulina Murzańska" />
+    <meta
+      name="keywords"
+      content="manager hotelu, dyrektor hotelu, kierownik hotelu, otwarcie hotelu, pre-opening, kategoryzacja hotelu, HACCP, zarządzanie zespołem, budżet, KPI, OTA, KWHotel, Chart, YieldPlanet, Kraków"
+    />
+    <style>
+      @page {
+        size: A4;
+        margin: 13mm 14mm;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --ink: #12263a;
+        --text: #3b4652;
+        --muted: #6b7682;
+        --gold: #a07c46;
+        --gold-light: #d4b483;
+        --gold-bg: #faf6ef;
+        --gold-soft: #eadfcb;
+        --rule: #e5e1da;
+        --sep: #c9c2b6;
+      }
+
+      body {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 9pt;
+        line-height: 1.5;
+        color: var(--text);
+        font-variant-ligatures: none;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      @media screen {
+        body {
+          max-width: 210mm;
+          margin: 24px auto;
+          padding: 13mm 14mm;
+          box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+        }
+      }
+
+      a {
+        color: inherit;
+        text-decoration: underline;
+        text-decoration-thickness: 0.5px;
+        text-underline-offset: 2px;
+      }
+
+      strong {
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .sep {
+        padding: 0 5px;
+        color: var(--sep);
+      }
+
+      .i {
+        white-space: nowrap;
+      }
+
+      /* Header */
+      .hero {
+        padding: 18px 22px 16px;
+        border-radius: 6px;
+        background:
+          radial-gradient(circle at 100% 0%, rgba(212, 180, 131, 0.35), rgba(212, 180, 131, 0) 50%),
+          var(--ink);
+        color: #fff;
+      }
+
+      .hero h1 {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 23pt;
+        font-weight: 400;
+        line-height: 1.1;
+      }
+
+      .hero .role {
+        margin-top: 5px;
+        font-size: 10.5pt;
+        color: var(--gold-light);
+      }
+
+      .hero .tagline {
+        margin-top: 8px;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 11pt;
+        font-style: italic;
+        color: rgba(255, 255, 255, 0.92);
+      }
+
+      .contact {
+        margin-top: 11px;
+        padding-top: 10px;
+        border-top: 1px solid rgba(255, 255, 255, 0.18);
+        font-size: 8.4pt;
+        color: rgba(255, 255, 255, 0.92);
+      }
+
+      .contact .sep {
+        color: rgba(255, 255, 255, 0.35);
+      }
+
+      /* Sections */
+      section {
+        margin-top: 16px;
+      }
+
+      h2 {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 9px;
+        font-size: 8.5pt;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: var(--gold);
+      }
+
+      h2::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--rule);
+      }
+
+      .summary p + p {
+        margin-top: 5px;
+      }
+
+      /* Numbers */
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin-top: 14px;
+        border: 1px solid var(--rule);
+        border-radius: 6px;
+        list-style: none;
+      }
+
+      .stats li {
+        padding: 9px 12px;
+      }
+
+      .stats li + li {
+        border-left: 1px solid var(--rule);
+      }
+
+      .stats .num {
+        display: block;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 16pt;
+        line-height: 1.15;
+        color: var(--gold);
+      }
+
+      .stats .lbl {
+        font-size: 7.6pt;
+        line-height: 1.3;
+        color: var(--muted);
+      }
+
+      /* Experience */
+      .job-head,
+      .context {
+        break-after: avoid;
+      }
+
+      .job li,
+      .crisis {
+        break-inside: avoid;
+      }
+
+      .job + .job {
+        margin-top: 14px;
+      }
+
+      .job-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+      }
+
+      .job-head h3 {
+        font-size: 10.2pt;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .job-head h3 .org {
+        font-weight: 400;
+        color: var(--gold);
+      }
+
+      .date {
+        flex-shrink: 0;
+        font-size: 8.4pt;
+        color: var(--muted);
+      }
+
+      .context {
+        margin-top: 2px;
+        font-size: 8.4pt;
+        color: var(--muted);
+      }
+
+      .job ul {
+        margin-top: 6px;
+        padding-left: 14px;
+      }
+
+      .job li {
+        padding-left: 2px;
+      }
+
+      .job li + li {
+        margin-top: 3px;
+      }
+
+      .job li::marker {
+        color: var(--gold);
+      }
+
+      .crisis {
+        margin-top: 8px;
+        padding: 9px 12px;
+        border: 1px solid var(--gold-soft);
+        border-radius: 6px;
+        background: var(--gold-bg);
+      }
+
+      .crisis .title {
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .crisis p + p {
+        margin-top: 3px;
+      }
+
+      /* Skills */
+      .skills {
+        display: grid;
+        grid-template-columns: 42mm 1fr;
+        gap: 6px 12px;
+      }
+
+      .skills dt {
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .skills dd {
+        font-size: 8.6pt;
+      }
+
+      /* Bottom */
+      .cols {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 18px;
+      }
+
+      .cols ul {
+        list-style: none;
+      }
+
+      .cols li + li {
+        margin-top: 5px;
+      }
+
+      .sub {
+        color: var(--muted);
+        white-space: nowrap;
+      }
+
+      .gdpr {
+        margin-top: 18px;
+        font-size: 6.5pt;
+        line-height: 1.4;
+        color: var(--muted);
+        break-inside: avoid;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <h1>Paulina Murzańska</h1>
+      <p class="role">Manager i dyrektor hotelu · 12 lat w hotelarstwie, ponad 4 lata w IT</p>
+      <p class="tagline">Łączę hotelarstwo z technologią.</p>
+      <p class="contact">
+        <a href="mailto:p.murzanska@gmail.com">p.murzanska@gmail.com</a><span class="sep">|</span
+        ><a href="tel:+48514132314">+48 514 132 314</a><span class="sep">|</span>Kraków<span class="sep">|</span
+        ><a href="https://paulina-hotelarstwo.vercel.app">paulina-hotelarstwo.vercel.app</a><span class="sep">|</span
+        ><a href="https://www.linkedin.com/in/paulina-murza%C5%84ska-858b6544/">LinkedIn</a>
+      </p>
+    </div>
+
+    <section class="summary">
+      <h2>Profil zawodowy</h2>
+      <p>
+        Przez 12 lat zarządzałam hotelami w Krakowie, w tym przez 9 lat na stanowisku managera i dyrektora hotelu.
+        Otworzyłam od podstaw dwa obiekty, przeprowadziłam kategoryzację hotelu do trzech gwiazdek, kierowałam trzema
+        hotelami i zespołem liczącym ponad 40 osób, a po pandemii w ciągu miesiąca przywróciłam je do pełnej
+        działalności.
+      </p>
+      <p>
+        Od 2022 roku pracuję jako programistka front-end w projektach dla klientów zagranicznych. Szukam roli, w której
+        wykorzystam doświadczenie hotelarskie i wiedzę o systemach, danych oraz automatyzacji.
+      </p>
+    </section>
+
+    <ul class="stats">
+      <li><span class="num">12</span><span class="lbl">lat w hotelarstwie, w tym 9 jako manager i dyrektor hotelu</span></li>
+      <li><span class="num">2</span><span class="lbl">hotele otwarte od podstaw (2013 i 2016)</span></li>
+      <li><span class="num">40+</span><span class="lbl">osób w zespole, trzy hotele pod wspólnym zarządem</span></li>
+      <li><span class="num">1 mies.</span><span class="lbl">na ponowne otwarcie trzech hoteli po pandemii</span></li>
+    </ul>
+
+    <section>
+      <h2>Doświadczenie zawodowe</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Manager i dyrektor hotelu <span class="org">· Apartments Group (Artery Hotels), Kraków</span></h3>
+          <span class="date">01.2013 – 03.2022</span>
+        </div>
+        <p class="context">
+          Yarden Hotel oraz Abella Suites &amp; Apartments od 2013 roku, od kwietnia 2021 roku również Zulian Aparthotel:
+          trzy obiekty pod wspólnym zarządem. W tym okresie firma rozwinęła się z jednego obiektu do grupy sześciu hoteli
+          zatrudniającej ponad 100 osób.
+        </p>
+        <ul>
+          <li>
+            <strong>Otwarcia hoteli:</strong> przygotowałam i przeprowadziłam otwarcie hoteli Yarden (50 pokoi, 2013)
+            i Zulian Aparthotel (32 pokoje, 2016), w tym rekrutację i szkolenie zespołów, opracowanie procedur i odbiory
+            techniczne, łącznie z odbiorem przeciwpożarowym.
+          </li>
+          <li>
+            <strong>Kategoryzacja i HACCP:</strong> w 2018 roku przeprowadziłam kategoryzację hotelu Yarden do trzech
+            gwiazdek oraz przejęłam zarządzanie restauracją hotelową, w której uporządkowałam dokumentację i wdrożyłam
+            system HACCP.
+          </li>
+          <li>
+            <strong>Zarządzanie obiektami:</strong> odpowiadałam za całość działalności: operacje, zespół, sprzedaż,
+            finanse i utrzymanie techniczne.
+          </li>
+          <li>
+            <strong>Zespół:</strong> rekrutacja, szkolenia i ocena ponad 40 pracowników, a w razie potrzeby rozwiązywanie
+            umów, zgodnie z przepisami prawa pracy.
+          </li>
+          <li>
+            <strong>Sprzedaż i finanse:</strong> sprzedaż i marketing na rynkach międzynarodowych, zarządzanie kanałami
+            OTA, analizy finansowe, kontrola budżetu i rozliczenia z partnerami biznesowymi.
+          </li>
+          <li>
+            <strong>Procedury:</strong> opracowałam procedury operacyjne, które firma stosuje do dziś.
+          </li>
+          <li>
+            <strong>Relacje:</strong> reprezentowałam hotel wobec gości, właścicieli i partnerów, odpowiadałam za
+            rozwiązywanie problemów i public relations.
+          </li>
+        </ul>
+        <div class="crisis">
+          <p class="title">Zarządzanie kryzysowe w czasie pandemii</p>
+          <p>
+            <strong>Wiosna 2020:</strong> uzgadniałam z właścicielami kolejne decyzje, przeprowadziłam proces redukcji
+            zatrudnienia, dostosowywałam działalność do obostrzeń i utrzymywałam obiekty w gotowości do otwarcia.
+          </p>
+          <p>
+            <strong>Lato 2021:</strong> w ciągu miesiąca, przy ograniczonym wsparciu, uruchomiłam ponownie trzy hotele,
+            samodzielnie przywróciłam do działania ich infrastrukturę techniczną i odbudowałam 40-osobowy zespół recepcji,
+            restauracji i pozostałych działów.
+          </p>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Manager <span class="org">· Apartments Group, Blue Bells Apartments, Kraków</span></h3>
+          <span class="date">09.2010 – 01.2013</span>
+        </div>
+        <ul>
+          <li>Kierowałam zespołem i nadzorowałam wszystkie procesy w obiekcie.</li>
+          <li>Odpowiadałam za sprawy kadrowe, utrzymanie techniczne i rozliczenia z partnerami biznesowymi.</li>
+          <li>Rozwiązywałam bieżące problemy i reprezentowałam firmę wobec gości i partnerów.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Front-end Developer, Lead Front-end Developer <span class="org">· Sofomo (software house)</span></h3>
+          <span class="date">03.2022 – obecnie</span>
+        </div>
+        <p class="context">
+          Projekty dla klientów zagranicznych, często dwa lub trzy jednocześnie. Wcześniej, równolegle z pracą w hotelu,
+          nauka programowania i kurs Full Stack Developer (420 godzin).
+        </p>
+        <ul>
+          <li>
+            Z własnej inicjatywy stworzyłam system dokumentacji obejmujący 5 aplikacji i 15 wydań, w tym dokumentację
+            wymaganą przez dział compliance.
+          </li>
+          <li>
+            Dwukrotnie pełniłam funkcję Lead Front-end Developera: ustalałam standardy pracy 6-osobowego zespołu
+            i odpowiadałam za kontakt z klientem.
+          </li>
+          <li>Stworzyłam narzędzie, które umożliwiło osobom nietechnicznym samodzielne uruchamianie testów.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Kompetencje</h2>
+      <dl class="skills">
+        <dt>Zarządzanie hotelem</dt>
+        <dd>
+          <span class="i">Otwarcia obiektów (pre-opening) <span class="sep">|</span></span>
+          <span class="i">kategoryzacja hotelu <span class="sep">|</span></span>
+          <span class="i">zarządzanie kilkoma obiektami <span class="sep">|</span></span>
+          <span class="i">zarządzanie kryzysowe <span class="sep">|</span></span>
+          <span class="i">utrzymanie techniczne</span>
+        </dd>
+        <dt>Zespół i HR</dt>
+        <dd>
+          <span class="i">Rekrutacja i szkolenia <span class="sep">|</span></span>
+          <span class="i">ocena pracowników <span class="sep">|</span></span>
+          <span class="i">prawo pracy <span class="sep">|</span></span>
+          <span class="i">zespoły ponad 40 osób</span>
+        </dd>
+        <dt>Sprzedaż i finanse</dt>
+        <dd>
+          <span class="i">Kanały OTA <span class="sep">|</span></span>
+          <span class="i">sprzedaż międzynarodowa <span class="sep">|</span></span>
+          <span class="i">analizy finansowe <span class="sep">|</span></span>
+          <span class="i">budżet i KPI <span class="sep">|</span></span>
+          <span class="i">rozliczenia z partnerami</span>
+        </dd>
+        <dt>Jakość i bezpieczeństwo</dt>
+        <dd>
+          <span class="i">Procedury operacyjne <span class="sep">|</span></span>
+          <span class="i">HACCP <span class="sep">|</span></span>
+          <span class="i">odbiory przeciwpożarowe <span class="sep">|</span></span>
+          <span class="i">standardy obsługi gości</span>
+        </dd>
+        <dt>Systemy i narzędzia</dt>
+        <dd>
+          <span class="i">KWHotel <span class="sep">|</span></span>
+          <span class="i">Chart <span class="sep">|</span></span>
+          <span class="i">Avail Pro <span class="sep">|</span></span>
+          <span class="i">YieldPlanet <span class="sep">|</span></span>
+          <span class="i">MS Excel (zaawansowany) <span class="sep">|</span></span>
+          <span class="i">MS Office <span class="sep">|</span></span>
+          <span class="i">Canva <span class="sep">|</span></span>
+          <span class="i">Jira <span class="sep">|</span></span>
+          <span class="i">Confluence</span>
+        </dd>
+        <dt>Technologia</dt>
+        <dd>
+          <span class="i">Wdrażanie systemów <span class="sep">|</span></span>
+          <span class="i">automatyzacja zadań <span class="sep">|</span></span>
+          <span class="i">narzędzia AI <span class="sep">|</span></span>
+          <span class="i">programowanie (JavaScript, React)</span>
+        </dd>
+      </dl>
+    </section>
+
+    <section class="cols">
+      <div>
+        <h2>Wykształcenie i kursy</h2>
+        <ul>
+          <li>
+            <strong>Magister ekonomii</strong>, Zarządzanie zasobami ludzkimi i doradztwo, Uniwersytet Ekonomiczny
+            w Krakowie <span class="sub">(2010 – 2013)</span>
+          </li>
+          <li>
+            <strong>Licencjat ekonomii</strong>, Międzynarodowe stosunki gospodarcze, specjalizacja finanse, Uniwersytet
+            Ekonomiczny w Krakowie <span class="sub">(2006 – 2010)</span>
+          </li>
+          <li>
+            <strong>Full Stack Developer</strong>, Codebrainers, 420 godzin <span class="sub">(2020 – 2021)</span>
+          </li>
+          <li>
+            <strong>Front Desk – Your Challenge</strong> <span class="sub">(2013)</span>
+          </li>
+          <li>
+            <strong>Marketing i zarządzanie obiektami turystycznymi i hotelowymi</strong> <span class="sub">(2012)</span>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h2>Języki i informacje dodatkowe</h2>
+        <ul>
+          <li><strong>Polski</strong> ojczysty <span class="sep">|</span> <strong>Angielski</strong> C1 (biegły)</li>
+          <li>Prawo jazdy kat. B</li>
+          <li>
+            Portfolio IT (w języku angielskim):
+            <a class="i" href="https://paulina-frontend.vercel.app">paulina-frontend.vercel.app</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <p class="gdpr">
+      Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji
+      zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie
+      ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych
+      oraz uchylenia dyrektywy 95/46/WE (RODO).
+    </p>
+  </body>
+</html>
