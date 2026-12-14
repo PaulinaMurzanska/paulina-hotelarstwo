@@ -1,0 +1,118 @@
+{
+  "profile": {
+    "name": "Paulina Murzańska",
+    "role": "Manager w hotelarstwie",
+    "headline": ["Otwieram hotele.", "Buduję zespoły.", "Porządkuję procesy."],
+    "intro": "12 lat na stanowiskach kierowniczych w hotelarstwie: dwa hotele otwarte od podstaw, procedury stosowane do dziś i zespoły liczące ponad 20 osób. Od ponad 4 lat pracuję też w projektach IT dla klientów międzynarodowych, więc systemy, dane i nowe narzędzia to dla mnie codzienność.",
+    "summary": "Manager w hotelarstwie z 12-letnim doświadczeniem kierowniczym. Otworzyłam od podstaw dwa hotele, opracowałam procedury operacyjne stosowane do dziś, planowałam i kontrolowałam budżety, rekrutowałam i prowadziłam zespoły liczące ponad 20 osób. Od 2022 roku pracuję w projektach IT dla klientów zagranicznych, gdzie porządkuję dokumentację, procesy i przepływ informacji.",
+    "availability": "Otwarta na nowe wyzwania",
+    "location": "Kraków",
+    "email": "p.murzanska@gmail.com",
+    "phone": "+48 514 132 314",
+    "phoneHref": "tel:+48514132314",
+    "linkedin": "https://www.linkedin.com/in/paulina-murza%C5%84ska-858b6544/",
+    "website": "https://paulina-hotelarstwo.vercel.app",
+    "itPortfolio": "https://paulina-frontend.vercel.app",
+    "lookingFor": [
+      "Manager hotelu lub obiektu",
+      "Kierownik operacyjny",
+      "Otwarcia nowych obiektów (pre-opening)",
+      "Standaryzacja procedur w sieci hoteli",
+      "Wdrażanie systemów i digitalizacja w hotelarstwie"
+    ]
+  },
+  "stats": [
+    { "value": "12", "label": "lat na stanowiskach kierowniczych w hotelarstwie" },
+    { "value": "2", "label": "hotele otwarte od podstaw" },
+    { "value": "20+", "label": "osób w prowadzonych zespołach" },
+    { "value": "C1", "label": "angielski, praca z gośćmi z całego świata" }
+  ],
+  "strengths": [
+    {
+      "icon": "key",
+      "title": "Otwarcia hoteli",
+      "description": "Dwa hotele otwarte od podstaw: plan i harmonogram otwarcia, budżet, rekrutacja i szkolenie zespołu, wdrożenie standardów obsługi."
+    },
+    {
+      "icon": "clipboard",
+      "title": "Procedury i standardy",
+      "description": "Opracowałam procedury operacyjne i standardy pracy, które są stosowane w hotelach do dziś."
+    },
+    {
+      "icon": "trending",
+      "title": "Budżet i wyniki",
+      "description": "Planowanie i kontrola budżetu, monitorowanie kosztów i wskaźników KPI, raporty dla właścicieli i zarządu."
+    },
+    {
+      "icon": "users",
+      "title": "Zespół",
+      "description": "Rekrutacja, wdrażanie, ocena i, gdy było to konieczne, zwalnianie pracowników. Zespoły liczące ponad 20 osób w kilku działach."
+    },
+    {
+      "icon": "smile",
+      "title": "Goście i partnerzy",
+      "description": "Obsługa gości międzynarodowych, reklamacje i trudne sytuacje, współpraca z partnerami biznesowymi i dostawcami."
+    },
+    {
+      "icon": "cpu",
+      "title": "Systemy i technologia",
+      "description": "Ponad 4 lata w IT: nowe systemy wdrażam szybko, porządkuję dane i dokumentację, wykorzystuję narzędzia AI."
+    }
+  ],
+  "experience": [
+    {
+      "title": "Stanowiska kierownicze w hotelarstwie",
+      "org": "12 lat",
+      "period": "",
+      "employers": [],
+      "points": [
+        "Otwarcie dwóch hoteli od podstaw: plan i harmonogram otwarcia, budżet, rekrutacja i szkolenie zespołu, wdrożenie standardów obsługi.",
+        "Opracowanie procedur operacyjnych i standardów pracy, które są stosowane w hotelach do dziś.",
+        "Planowanie i kontrola budżetu, monitorowanie kosztów i wskaźników KPI, zestawienia i raporty dla właścicieli i zarządu.",
+        "Zarządzanie zespołami liczącymi ponad 20 osób w kilku działach: rekrutacja, wdrażanie, ocena, zwalnianie.",
+        "Obsługa gości międzynarodowych, rozwiązywanie reklamacji i konfliktów, współpraca z partnerami biznesowymi i dostawcami."
+      ]
+    },
+    {
+      "title": "Front-end Developer, Lead Front-end Developer",
+      "org": "Sofomo (software house)",
+      "period": "03.2022 – obecnie",
+      "employers": [],
+      "points": [
+        "Projekty dla klientów zagranicznych, często 2–3 równolegle, każdy z innym zespołem, narzędziami i terminami.",
+        "Z własnej inicjatywy zbudowałam system dokumentacji dla 5 aplikacji i 15 wydań, w tym dokumenty wymagane przez dział compliance.",
+        "Dwukrotnie w roli Lead Front-end Developer: standardy pracy dla 6-osobowego zespołu i kontakt z klientem.",
+        "Narzędzie, dzięki któremu osoby nietechniczne same uruchamiały testy, bez ręcznej koordynacji."
+      ]
+    },
+    {
+      "title": "Zmiana ścieżki zawodowej",
+      "org": "nauka programowania i pierwsze projekty",
+      "period": "2020 – 2022",
+      "employers": [],
+      "points": [
+        "Samodzielna nauka programowania, potem intensywny kurs Full Stack Developer (420 h).",
+        "Pierwszy projekt dla klienta zrealizowany w całości samodzielnie: od ustaleń po wdrożenie."
+      ]
+    }
+  ],
+  "techEdge": {
+    "title": "Hotelarstwo, które rozumie technologię",
+    "description": "Po latach w IT patrzę na hotel także od strony systemów i danych. To przydaje się wszędzie tam, gdzie obiekt wdraża nowe narzędzia albo chce pracować sprawniej.",
+    "points": [
+      { "title": "Wdrażanie systemów", "description": "Nowe narzędzia opanowuję w kilka dni i potrafię przeszkolić z nich zespół." },
+      { "title": "Dane i raporty", "description": "Wykształcenie ekonomiczne i praca z danymi na co dzień: KPI, koszty, zestawienia." },
+      { "title": "Dokumentacja i procedury", "description": "Porządkuję wiedzę tak, żeby nowa osoba w zespole wiedziała, co robić." },
+      { "title": "AI w praktyce", "description": "Na co dzień korzystam z narzędzi AI do analizy dokumentów i automatyzacji powtarzalnej pracy." }
+    ]
+  },
+  "education": [
+    { "degree": "Magister ekonomii", "field": "Zarządzanie zasobami ludzkimi i doradztwo", "school": "Uniwersytet Ekonomiczny w Krakowie", "years": "2010 – 2013" },
+    { "degree": "Licencjat ekonomii", "field": "Międzynarodowe stosunki gospodarcze, specjalizacja finanse", "school": "Uniwersytet Ekonomiczny w Krakowie", "years": "2006 – 2010" },
+    { "degree": "Full Stack Developer", "field": "Python, SQL, JavaScript (420 h)", "school": "Codebrainers", "years": "2020 – 2021" }
+  ],
+  "languages": [
+    { "name": "Polski", "level": "ojczysty" },
+    { "name": "Angielski", "level": "C1 (biegły)" }
+  ]
+}

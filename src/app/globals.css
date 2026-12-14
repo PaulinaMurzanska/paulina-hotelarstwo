@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #faf7f2;
+  --bg-secondary: #f3ede3;
+  --bg-ink: #12263a;
+  --border-soft: rgba(18, 38, 58, 0.1);
+  --text-primary: #12263a;
+  --text-secondary: #45505c;
+  --text-muted: #7a828b;
+  --gold: #b08d57;
+  --gold-light: #d4b483;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.font-serif {
+  font-family: var(--font-playfair), Georgia, serif;
+}
