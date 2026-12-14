@@ -46,7 +46,7 @@
     {
       "icon": "clipboard",
       "title": "Procedury i bezpieczeństwo",
-      "description": "Procedury operacyjne stosowane do dziś. W restauracji śniadaniowej uporządkowałam dokumentację i wdrożyłam od nowa procedury BHP i sanitarne."
+      "description": "Procedury operacyjne stosowane do dziś. W restauracji hotelowej uporządkowałam dokumentację i wdrożyłam procedury HACCP."
     },
     {
       "icon": "trending",
@@ -70,6 +70,7 @@
         "points": [
           "Koordynacja wszystkich decyzji z właścicielami hotelu.",
           "Przeprowadzenie procesu zwolnień całego zespołu.",
+          "Dostosowanie pracy hotelu do obostrzeń Covid-19.",
           "Utrzymanie obiektu w gotowości do ponownego otwarcia w każdej chwili."
         ]
       },
@@ -88,15 +89,15 @@
   "experience": [
     {
       "title": "Manager hotelu",
-      "org": "Artary Hotels",
+      "org": "Artary Hotels (Apartments Group)",
       "period": "03.2013 – 03.2022",
-      "context": "Yarden Aparthotel, Zulian Aparthotel (32 pokoje) i Abella Suites: trzy marki przy jednej ulicy, od 2020 roku pod jednym zarządem.",
+      "context": "Yarden Hotel od 2013 roku, od kwietnia 2021 także Zulian Aparthotel (32 pokoje) i Abella Suites: trzy marki przy jednej ulicy pod jednym zarządem.",
       "milestones": [
-        { "year": "2013", "text": "Otwarcie Yarden Aparthotel: pre-opening i budowa zespołu od podstaw." },
+        { "year": "2013", "text": "Otwarcie Yarden Hotel: pre-opening i budowa zespołu od podstaw." },
         { "year": "2016", "text": "Otwarcie Zulian Aparthotel (32 pokoje): pre-opening i budowa zespołu od podstaw." },
-        { "year": "2018", "text": "Przejęcie restauracji śniadaniowej po poprzednim kierownictwie: dokumentacja i procedury BHP oraz sanitarne wdrożone od nowa." },
-        { "year": "2020", "text": "Połączenie trzech marek pod jednym zarządem, ponad 40 pracowników. Zamknięcie hotelu w pandemii." },
-        { "year": "2021", "text": "Restart hotelu w około miesiąc, ponad 30 osób z powrotem w pracy." }
+        { "year": "2018", "text": "Przejęcie restauracji hotelowej (śniadania w formie bufetu) po poprzednim kierownictwie: dokumentacja i wdrożenie procedur HACCP." },
+        { "year": "2020", "text": "Pandemia: zamknięcie hotelu, zwolnienia, dostosowanie do obostrzeń Covid-19." },
+        { "year": "2021", "text": "Restart hotelu w około miesiąc. Od kwietnia trzy marki pod jednym zarządem, ponad 40 pracowników." }
       ],
       "points": [
         "Kompleksowe zarządzanie obiektami: operacje, personel, sprzedaż, finanse i utrzymanie techniczne.",
@@ -104,19 +105,21 @@
         "Sprzedaż i marketing na rynku międzynarodowym, zarządzanie kanałami OTA, relacje z gośćmi.",
         "Analizy finansowe, budżet i rozliczenia z partnerami biznesowymi.",
         "Opracowanie i wdrożenie procedur, które są stosowane w hotelach do dziś.",
+        "Zarządzanie restauracją hotelową i wdrożenie procedur HACCP.",
         "Formalności związane z odbiorem przeciwpożarowym budynku i proces kategoryzacji hotelu.",
-        "Rozwiązywanie problemów i reprezentowanie hotelu wobec gości, właścicieli i partnerów."
+        "Rozwiązywanie problemów, public relations i reprezentowanie hotelu wobec gości, właścicieli i partnerów."
       ]
     },
     {
       "title": "Manager apartamentów",
       "org": "Apartments Group S.C.",
       "period": "09.2010 – 03.2013",
+      "context": "Blue Bells Apartments",
       "points": [
         "Zarządzanie zespołem i nadzór nad wszystkimi procesami obiektu.",
         "Zarządzanie personelem i utrzymanie techniczne obiektu.",
         "Rozliczenia z partnerami biznesowymi firmy.",
-        "Rozwiązywanie problemów i reprezentowanie firmy wobec gości i partnerów."
+        "Rozwiązywanie problemów, public relations i reprezentowanie firmy wobec gości i partnerów."
       ]
     },
     {
