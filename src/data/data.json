@@ -7,9 +7,10 @@
     "headlineAccent": "z technologią.",
     "story": [
       "Przez 12 lat zarządzałam hotelami w Krakowie. Otworzyłam od podstaw dwa obiekty, kierowałam trzema hotelami i zespołem liczącym ponad 40 osób, a po pandemii w ciągu miesiąca przywróciłam je do pełnej działalności.",
-      "Od 2022 roku pracuję jako programistka front-end i tworzę aplikacje dla klientów zagranicznych. Obecnie szukam roli, w której wykorzystam doświadczenie z obu tych obszarów."
-    ],
-    "summary": "Manager i dyrektor hotelu z 12-letnim doświadczeniem w hotelarstwie, od 2022 roku programistka front-end. Otworzyłam od podstaw dwa hotele w Krakowie, kierowałam trzema obiektami i zespołem liczącym ponad 40 osób, a po pandemii w ciągu miesiąca przywróciłam je do pełnej działalności. Łączę doświadczenie hotelarskie z wiedzą technologiczną.",
+      "Od 2022 roku pracuję jako programistka front-end i tworzę aplikacje dla klientów zagranicznych. Obecnie szukam roli, w której wykorzystam doświadczenie z obu tych obszarów.",
+      "Niezależnie od branży działam tak samo: gdy pojawia się problem, nie czekam na polecenia, tylko szukam rozwiązania. Stale sprawdzam też, co da się usprawnić, bo wierzę, że zawsze można coś zrobić lepiej."
+ ],
+    "summary": "Manager i dyrektor hotelu z 12-letnim doświadczeniem w hotelarstwie, od 2022 roku programistka front-end. Otworzyłam od podstaw dwa hotele w Krakowie, kierowałam trzema obiektami i zespołem liczącym ponad 40 osób, a po pandemii w ciągu miesiąca przywróciłam je do pełnej działalności. Łączę doświadczenie hotelarskie z wiedzą technologiczną. Nie czekam na polecenia: szukam rozwiązań i stale usprawniam to, co już działa.",
     "availability": "Otwarta na nowe propozycje",
     "location": "Kraków",
     "email": "p.murzanska@gmail.com",
@@ -143,8 +144,8 @@
       "period": "03.2022 – obecnie",
       "points": [
         "Realizuję projekty dla klientów zagranicznych, często dwa lub trzy jednocześnie, z różnymi zespołami i harmonogramami.",
-        "Z własnej inicjatywy stworzyłam system dokumentacji obejmujący 5 aplikacji i 15 wydań, w tym dokumentację wymaganą przez dział compliance.",
-        "Dwukrotnie pełniłam funkcję Lead Front-end Developera: ustalałam standardy pracy 6-osobowego zespołu i odpowiadałam za kontakt z klientem.",
+        "W projekcie dla amerykańskiej firmy z branży medycznej zostałam zatrudniona do wsparcia aplikacji. Zdiagnozowałam jej problemy, przygotowałam plan dalszego rozwoju i przedstawiłam go zespołowi. 6-osobowy zespół rozwijał aplikację zgodnie z tym planem, a ja objęłam funkcję Lead Front-end Developera.",
+        "W obecnym projekcie łączę dwie role: jako inżynier QA i dokumentacji przygotowuję i przeprowadzam wydania, a jako programistka rozwijam front-end aplikacji. Rozproszoną dokumentację z plików SharePoint przeniosłam do jednej, uporządkowanej aplikacji.",
         "Stworzyłam narzędzie, które umożliwiło osobom nietechnicznym samodzielne uruchamianie testów."
       ]
     },
